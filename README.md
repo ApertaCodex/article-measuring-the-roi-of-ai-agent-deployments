@@ -417,19 +417,3 @@ The framework above: baseline unit economics, four-bucket cost modeling, scenari
 Start by measuring what you have. Build the pessimistic scenario first. If it is still positive, you have a deployment worth making.
 
 Omnithium provides the observability and cost governance needed to keep your ROI models accurate over time, learn more at [omnithium.ai](https://omnithium.ai) or see [pricing](https://omnithium.ai/pricing) and [resources](https://omnithium.ai/resources).
-
----
-
-*Originally published on the [Omnithium Blog](https://omnithium.ai/blog/measuring-ai-agent-roi).*
-
-📚 Explore more articles on the [Omnithium Blog](https://omnithium.ai/blog)
-
-🚀 [Get started with Omnithium](https://omnithium.ai/signup) | [Explore the platform](https://omnithium.ai/platform/) | [Book a demo](https://omnithium.ai/demo/) | [Resources](https://omnithium.ai/resources)
-
----
-
-**[Omnithium](https://omnithium.ai)** -- the AI agent platform for enterprises.
-
-📚 [Explore the Omnithium Blog](https://omnithium.ai/blog) for more insights.
-
-🚀 [Get started](https://omnithium.ai/signup) | [Explore the platform](https://omnithium.ai/platform/) | [Book a demo](https://omnithium.ai/demo/) | [Resources](https://omnithium.ai/resources)
